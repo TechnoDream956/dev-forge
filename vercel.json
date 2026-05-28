@@ -3,11 +3,15 @@
   "builds": [
     { "src": "api/review.py",   "use": "@vercel/python" },
     { "src": "api/generate.py", "use": "@vercel/python" },
-    { "src": "index.html",      "use": "@vercel/static"  }
+    { "src": "index.html",      "use": "@vercel/static" },
+    { "src": "style.css",       "use": "@vercel/static" },
+    { "src": "script.js",       "use": "@vercel/static" }
   ],
   "routes": [
     { "src": "/api/review",   "dest": "/api/review.py"   },
     { "src": "/api/generate", "dest": "/api/generate.py" },
+    { "src": "/style.css",    "dest": "/style.css"       },
+    { "src": "/script.js",    "dest": "/script.js"       },
     { "src": "/(.*)",         "dest": "/index.html"      }
   ]
 }

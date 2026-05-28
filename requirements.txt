@@ -1,0 +1,1 @@
+# No external packages needed — stdlib urllib used for all HTTP calls

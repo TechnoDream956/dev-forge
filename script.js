@@ -136,7 +136,8 @@ function renderReview(data) {
 
 // ── RUN REVIEW ────────────────────────────────────────
 async function runReview() {
-  const code = document.getElementById('codeInput').value.trim();
+  const codeInput = document.getElementById('codeInput');
+  const code = codeInput.value.trim();
   if (!code) return showToast('Please paste some code first.');
 
   const btn = document.getElementById('reviewBtn');
